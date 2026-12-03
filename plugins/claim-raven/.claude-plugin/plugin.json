@@ -1,6 +1,6 @@
 {
   "name": "claim-raven",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Use your Claim Raven workspace in Claude Code or Codex: your conditions, VA.gov copy, deadlines, saved reports, VA rules, condition research and Board of Veterans' Appeals decisions. Read only.",
   "author": {
     "name": "Claim Raven",
@@ -15,6 +15,6 @@
     "va-claims",
     "mcp"
   ],
-  "license": "MIT",
+  "license": "Proprietary",
   "privacyPolicyUrl": "https://claimraven.com/privacy-policy"
 }

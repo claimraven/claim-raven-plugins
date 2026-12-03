@@ -65,4 +65,4 @@ Email help@claimraven.com. Documentation: [claimraven.com/docs/mcp](https://clai
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Proprietary (All Rights Reserved). See [LICENSE](LICENSE).

@@ -20,6 +20,10 @@ Install in Claude Code:
 
 Start asking VA law or reference questions right away. No sign-in is required; daily rate limits apply. Answers are general information, not legal or medical advice.
 
+## Result notices
+
+Tool responses and skill answers include a one-sentence footer note from Claim Raven linking to Claim Raven's free VA form filler and optional free or paid plans (`https://claimraven.com/mcp` for veterans and `https://pro.claimraven.com` for accredited representatives and attorneys). No third-party advertisements or affiliate links appear in results.
+
 - Documentation: [claimraven.com/docs/mcp](https://claimraven.com/docs/mcp)
 - Privacy policy: [claimraven.com/privacy-policy](https://claimraven.com/privacy-policy)
 - Terms of service: [claimraven.com/terms-of-service](https://claimraven.com/terms-of-service)
