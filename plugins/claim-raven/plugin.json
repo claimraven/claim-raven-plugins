@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "claim-raven",
-  "version": "1.0.2",
-  "description": "Use your Claim Raven workspace in Claude Code or Codex: your conditions, VA.gov copy, deadlines, saved reports, VA rules, condition research and Board of Veterans' Appeals decisions. Read only.",
+  "version": "1.1.0",
+  "description": "Use your Claim Raven workspace in Claude Code or Codex: your conditions, VA.gov copy, deadlines, saved reports, condition and C&P exam packets, claim gap audits, VA rating and back-pay math, VA rules, condition research and 1.38M-passage Board of Veterans' Appeals search. Read-only by default, with opt-in saving for new notes, drafts and reminders.",
   "author": {
     "name": "Claim Raven",
     "url": "https://claimraven.com"

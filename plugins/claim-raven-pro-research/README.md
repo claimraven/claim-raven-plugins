@@ -1,12 +1,13 @@
 # Claim Raven Pro Research
 
-Research-only VA law and Board of Veterans' Appeals plugin for accredited representatives and attorneys with a [Claim Raven Pro](https://pro.claimraven.com) account. This connection reaches no client or member records; it provides read-only access to Board of Veterans' Appeals decisions and outcome figures, condition research, 38 CFR, 38 U.S.C., M21-1 and M21-5 text, and VA authority lookups.
+Research-only VA law and Board of Veterans' Appeals plugin for accredited representatives and attorneys with a [Claim Raven Pro](https://pro.claimraven.com) account. This connection reaches no client or member records; it provides read-only access to hybrid semantic and keyword search across 1.38 million Board of Veterans' Appeals ruling passages, Board outcome figures, condition research, 38 CFR, 38 U.S.C., M21-1 and M21-5 text, VA authority lookups, and deterministic VA rating and back-pay calculations.
 
 ## Included skills
 
 - `board-case-research`: pull Board grant, denial and remand figures, study winning decisions, and cite relevant opinions with dates.
 - `condition-theory-research`: map direct, secondary, presumptive and aggravation pathways, rating criteria, and exam evidence.
 - `va-authority-brief`: assemble statutes, regulations and manual provisions with verified text and last-confirmed dates.
+- `calculate-va-rating`: run exact 38 CFR 4.25 combined rating math, 38 CFR 4.26 bilateral factor calculations, monthly pay lookup, and historical back-pay or staged-rating estimates.
 
 ## Setup
 

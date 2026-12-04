@@ -9,6 +9,7 @@ Free, no-account VA law and benefits reference plugin for Claude Code and Codex 
 - `check-presumptive`: check PACT Act, Agent Orange, Gulf War, radiation and Camp Lejeune presumptive rules by condition or service location.
 - `find-va-form`: identify the right VA form for a filing, review, statement or release, with links to VA.gov and Claim Raven's free form filler.
 - `find-accredited-help`: look up free veterans service officers and VA-accredited attorneys and claims agents by state, city or ZIP code.
+- `calculate-va-rating`: calculate 38 CFR 4.25 combined ratings, 38 CFR 4.26 bilateral factor, monthly VA compensation by dependent status, and multi-year back-pay estimates.
 
 ## Setup
 

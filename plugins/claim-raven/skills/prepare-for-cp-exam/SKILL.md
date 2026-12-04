@@ -6,8 +6,8 @@ description: Use when a veteran has a VA compensation and pension (C&P) exam com
 # Prepare for a C&P exam
 
 1. Ask which condition the exam is for, if the veteran has not said.
-2. Call `research_condition` with topic `exam`, then topic `rating`, to learn what the examiner usually asks and measures and how VA rates the condition. Use `lookup_va_rules` for the rating criteria text.
-3. If this connection can read the veteran's workspace, use `list_conditions`, `search_records` and `read_record_pages` to find what their records already say about the condition, and `list_deadlines_and_tasks` for the exam date.
+2. Call `prepare_cp_exam_packet` with `condition` to pull the VA exam scope, rating criteria, current standing, upcoming exam deadlines, and matching notes and record excerpts in one step.
+3. If `prepare_cp_exam_packet` is unavailable or you need the full text of a specific rule or record page, use `research_condition` (with `exam` or `rating`), `lookup_va_rules`, or `read_record_pages`.
 4. Ask the veteran about symptoms on a bad day, how often they happen, and how they affect work and daily life. Do not invent or suggest symptoms they have not described.
 5. Help them make a short list of points to tell the examiner, in their own words.
 

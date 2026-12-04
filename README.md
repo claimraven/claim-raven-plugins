@@ -5,15 +5,15 @@ These plugins connect Claude Code and Codex to [Claim Raven](https://claimraven.
 1. It adds the Claim Raven connection (Claim Raven Connect, `https://mcp.claimraven.com/mcp`), so you only have to sign in to Claim Raven once.
 2. It adds short step-by-step guides ("skills") for common jobs, so the AI checks your Claim Raven account and official VA sources instead of guessing.
 
-Every plugin only reads. None of them can change, upload, delete, submit or send anything.
+Connections are read-only by default. If you explicitly turn on **Save notes, drafts and reminders** on the Claim Raven consent page, the veteran plugin can also add new notes, personal statement drafts, or deadline reminders when you ask; no plugin can edit, delete, or submit anything to VA. The research-only plugins (`claim-raven-research` and `claim-raven-pro-research`) are strictly read-only.
 
 ## The plugins
 
 | Plugin | For | What it helps with |
 |---|---|---|
-| `claim-raven` | Veterans with a Claim Raven account (Free included) | Check a VA decision letter, prepare for a C&P exam, draft a personal statement, plan a secondary condition claim, see what is due next, research a condition |
-| `claim-raven-pro-research` | Accredited representatives and attorneys with a Claim Raven Pro account | Board of Veterans' Appeals case research, VA authority briefs, condition theory research. Research only: no client records pass through this connection. |
-| `claim-raven-research` | Anyone, no account | Look up the exact text of a VA rule (38 CFR, 38 U.S.C., the M21 manuals), find the VA law on a question, check presumptive conditions, find the right VA form, and find accredited help nearby (free veterans service officers, attorneys and claims agents) |
+| `claim-raven` | Veterans with a Claim Raven account (Free included) | Check a VA decision letter, prepare for a C&P exam, draft a personal statement, plan a secondary condition claim, audit claim gaps, calculate VA ratings and back-pay, see what is due next, research a condition |
+| `claim-raven-pro-research` | Accredited representatives and attorneys with a Claim Raven Pro account | Board of Veterans' Appeals case research, VA authority briefs, condition theory research, VA rating and back-pay math. Research only: no client records pass through this connection. |
+| `claim-raven-research` | Anyone, no account | Look up the exact text of a VA rule (38 CFR, 38 U.S.C., the M21 manuals), find the VA law on a question, check presumptive conditions, find the right VA form, calculate VA combined ratings and back-pay, and find accredited help nearby (free veterans service officers, attorneys and claims agents) |
 
 ## Install in Claude Code
 
