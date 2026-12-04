@@ -21,7 +21,7 @@
     {
       "name": "claim-raven-research",
       "source": "./plugins/claim-raven-research",
-      "description": "Free, no account: VA rule text, the law for a VA benefits question, presumptive conditions, the right VA form, VA combined rating and back-pay math, and accredited help nearby. Tool results include a footer note linking to Claim Raven's free form filler and optional free or paid plans."
+      "description": "Free, no account: VA rule text, the law for a VA benefits question, presumptive conditions, the right VA form, VA combined rating and back-pay math, and accredited help nearby. No ads or plan promotion in results."
     }
   ]
 }

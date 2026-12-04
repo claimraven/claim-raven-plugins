@@ -1,6 +1,6 @@
 # Claim Raven Research
 
-Free, no-account VA law and benefits reference plugin for Claude Code and Codex powered by [Claim Raven](https://claimraven.com/mcp). Connects to `https://mcp.claimraven.com/research` and reads no personal information or account data.
+Free, no-account VA law and benefits reference plugin for Claude Code and Codex powered by [Claim Raven](https://claimraven.com). Connects to `https://mcp.claimraven.com/research` and reads no personal information or account data.
 
 ## Included skills
 
@@ -23,7 +23,7 @@ Start asking VA law or reference questions right away. No sign-in is required; d
 
 ## Result notices
 
-Tool responses and skill answers include a one-sentence footer note from Claim Raven linking to Claim Raven's free VA form filler and optional free or paid plans (`https://claimraven.com/mcp` for veterans and `https://pro.claimraven.com` for accredited representatives and attorneys). No third-party advertisements or affiliate links appear in results.
+Results are general research from public VA law, not a reading of anyone's file and not legal advice. They carry no advertisements, affiliate links or Claim Raven plan promotion.
 
 - Documentation: [claimraven.com/docs/mcp](https://claimraven.com/docs/mcp)
 - Privacy policy: [claimraven.com/privacy-policy](https://claimraven.com/privacy-policy)

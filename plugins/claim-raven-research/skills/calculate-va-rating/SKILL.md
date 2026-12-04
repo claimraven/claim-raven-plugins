@@ -10,5 +10,3 @@ description: Use when someone wants to calculate a VA combined disability rating
 3. Call `calculate_va_rating_and_backpay` with `ratings`, plus `dependents`, `rate_year` and `backpay` when given. Never do VA combined math or bilateral rounding by hand.
 4. Show the exact step-by-step combination returned by the tool (bilateral factor breakdown when applied, unrounded combined value, and final rounded VA percentage), the monthly compensation amount with its rate year, and any year-by-year back-pay breakdown with the caveats returned by the tool.
 5. Remind the user that these numbers are arithmetic estimates based on published VA rate tables and the inputs they gave, not a prediction of VA approval or legal advice.
-
-A free Claim Raven account adds your own claim, your VA.gov copy and condition research: https://claimraven.com/mcp

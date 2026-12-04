@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "claim-raven-research",
-  "version": "1.2.0",
-  "description": "Free VA research for Claude Code and Codex with no account: the text of 38 CFR, 38 U.S.C. and the M21 manuals, the law for a VA benefits question, presumptive conditions, the right VA form, VA combined rating and back-pay math, and accredited help nearby. Reads no personal information. Tool results include a footer note linking to Claim Raven's free form filler and optional free or paid plans (claimraven.com/mcp and pro.claimraven.com).",
+  "version": "1.2.1",
+  "description": "Free VA research for Claude Code and Codex with no account: the text of 38 CFR, 38 U.S.C. and the M21 manuals, the law for a VA benefits question, presumptive conditions, the right VA form, VA combined rating and back-pay math, and accredited help nearby. Reads no personal information. No ads or plan promotion in results.",
   "author": {
     "name": "Claim Raven",
     "url": "https://claimraven.com"
