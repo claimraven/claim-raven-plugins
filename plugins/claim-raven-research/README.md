@@ -1,6 +1,6 @@
 # Claim Raven Research
 
-Free, no-account VA law and benefits reference plugin for Claude Code and Codex powered by [Claim Raven](https://claimraven.com). Connects to `https://mcp.claimraven.com/research` and reads no personal information or account data.
+Free, no-account VA law and benefits reference plugin for Claude Code and Codex powered by [Claim Raven](https://claimraven.com). Connects to `https://mcp.claimraven.com/research`.
 
 ## Included skills
 
@@ -20,6 +20,12 @@ Install in Claude Code:
 ```
 
 Start asking VA law or reference questions right away. No sign-in is required; daily rate limits apply. Answers are general information, not legal or medical advice.
+
+## Privacy
+
+- No account, and no access to anyone's Claim Raven records or claims.
+- The tools take what you send them, such as a question, a condition, a ZIP code, service dates or ratings. That input is used only to answer and is never written to logs.
+- Daily limits count calls by network address. The stored counter holds a keyed hash, not the address.
 
 ## Result notices
 
