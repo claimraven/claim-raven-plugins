@@ -8,7 +8,7 @@
       "name": "claim-raven",
       "source": {
         "source": "local",
-        "path": "./plugins/claim-raven"
+        "path": "./codex-plugins/claim-raven"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -20,7 +20,7 @@
       "name": "claim-raven-pro-research",
       "source": {
         "source": "local",
-        "path": "./plugins/claim-raven-pro-research"
+        "path": "./codex-plugins/claim-raven-pro-research"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -32,7 +32,7 @@
       "name": "claim-raven-research",
       "source": {
         "source": "local",
-        "path": "./plugins/claim-raven-research"
+        "path": "./codex-plugins/claim-raven-research"
       },
       "policy": {
         "installation": "AVAILABLE",

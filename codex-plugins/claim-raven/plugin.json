@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "claim-raven",
+  "version": "1.1.1",
+  "description": "Use your Claim Raven workspace: your tracked conditions, synced VA account data, deadlines, saved reports, condition and C&P exam packets, claim gap audits, VA rating and back-pay math, VA rules, condition research and Board of Veterans' Appeals search. Read-only by default, with optional opt-in saving for new notes, drafts and reminders; see the privacy policy for data handling.",
+  "author": {
+    "name": "Claim Raven",
+    "url": "https://claimraven.com"
+  },
+  "homepage": "https://claimraven.com/mcp",
+  "keywords": [
+    "veterans",
+    "va-disability",
+    "va-claims",
+    "mcp"
+  ]
+}

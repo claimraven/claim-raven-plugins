@@ -11,17 +11,17 @@
     {
       "name": "claim-raven",
       "source": "./plugins/claim-raven",
-      "description": "For veterans with a Claim Raven account: your conditions, VA.gov copy, deadlines, saved reports, VA rules, condition research and Board decisions."
+      "description": "For veterans with a Claim Raven account: your tracked conditions, synced VA account data, deadlines, saved reports, VA rules, condition research and Board decisions."
     },
     {
       "name": "claim-raven-pro-research",
       "source": "./plugins/claim-raven-pro-research",
-      "description": "For accredited representatives and attorneys with a Claim Raven Pro account: Board decision research, VA law and condition research. No client records."
+      "description": "For accredited representatives and attorneys with a Claim Raven Pro account: Board decision research, VA law, condition research and VA rating math. Research tools only, not member claim workspaces."
     },
     {
       "name": "claim-raven-research",
       "source": "./plugins/claim-raven-research",
-      "description": "Free, no account: VA rule text, the law for a VA benefits question, presumptive conditions, the right VA form, VA combined rating and back-pay math, and accredited help nearby. No ads or plan promotion in results."
+      "description": "Public VA disability law and reference tools with no account required: 38 CFR, 38 U.S.C. and M21 text, VA legal authority, presumptive rules, VA forms, combined rating and back-pay math, and accredited help."
     }
   ]
 }
