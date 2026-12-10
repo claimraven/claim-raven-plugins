@@ -1,7 +1,7 @@
 {
   "name": "claim-raven-research",
-  "version": "1.2.3",
-  "description": "Public VA disability law and reference tools with no account required: 38 CFR, 38 U.S.C. and M21 text, VA legal authority, presumptive rules, VA forms, combined rating and back-pay math, and accredited help. Inputs you send (questions, conditions, ratings, dependents, service dates or ZIP codes) go to Claim Raven's remote server to answer and apply rate limits; see the privacy policy.",
+  "version": "1.2.4",
+  "description": "Public VA disability law and reference tools: 38 CFR, 38 U.S.C. and M21 text, VA legal authority, presumptive rules, VA forms, combined rating and back-pay math, and accredited help. Query inputs you submit (questions, conditions, ratings, dependents, service dates or ZIP codes) are sent to Claim Raven's remote server to return results; see the privacy policy for data handling.",
   "author": {
     "name": "Claim Raven",
     "url": "https://claimraven.com"
