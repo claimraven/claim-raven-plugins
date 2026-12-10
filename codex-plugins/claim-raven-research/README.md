@@ -13,6 +13,6 @@ Public VA law and benefits reference plugin powered by Claim Raven. Connects to 
 
 ## Data handling
 
-To answer a request, the tools send the inputs you provide (such as a question, medical condition, disability ratings, dependent counts, service dates or locations, or city, state or ZIP code) over HTTPS to Claim Raven's remote research server. Avoid entering names, Social Security numbers, VA file numbers or other identifying details. Daily rate limits apply. See the documentation, privacy policy and support links on the plugin listing for full data handling details.
+This connection accesses Claim Raven's public VA law and reference tools only and does not read member or client claim workspaces. Query inputs you send are transmitted over HTTPS to Claim Raven's remote server to return research results. Do not paste names, Social Security numbers, VA file numbers or identifying records into your queries. Daily rate limits apply. See the plugin listing for documentation, privacy policy and support links.
 
 Claim Raven is independent from VA. Results are general research from public VA law, official VA forms, published rate tables and public accreditation directories, not legal or medical advice.
